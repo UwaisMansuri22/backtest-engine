@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-12-02T11:59:39.526935+00:00",
+  "dry_run": false,
+  "status": "aborted",
+  "price_rows": 420,
+  "price_cols": [
+    "XLK",
+    "XLF",
+    "XLV",
+    "XLE",
+    "XLY",
+    "XLP",
+    "XLI",
+    "XLB",
+    "XLU",
+    "XLRE",
+    "XLC",
+    "TLT",
+    "GLD",
+    "IEF"
+  ],
+  "regime_risk_on": true,
+  "active_assets": [
+    "XLK",
+    "XLE",
+    "XLB"
+  ],
+  "target_weights": {
+    "XLK": 0.2139,
+    "XLE": 0.3411,
+    "XLB": 0.445
+  },
+  "account_equity": 106809.64,
+  "current_weights": {
+    "XLE": 0.3174,
+    "XLK": 0.2711,
+    "XLV": 0.4114
+  },
+  "orders": [
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": 36.897912,
+      "notional": 6111.03,
+      "delta_weight": -0.0572,
+      "price": 165.62
+    },
+    {
+      "symbol": "XLV",
+      "side": "sell",
+      "qty": 240.707434,
+      "notional": 43936.33,
+      "delta_weight": -0.4114,
+      "price": 180.8
+    },
+    {
+      "symbol": "XLE",
+      "side": "buy",
+      "qty": 40.12715,
+      "notional": 2532.42,
+      "delta_weight": 0.0237,
+      "price": 63.11
+    },
+    {
+      "symbol": "XLB",
+      "side": "buy",
+      "qty": 919.525823,
+      "notional": 47530.29,
+      "delta_weight": 0.445,
+      "price": 51.69
+    }
+  ],
+  "rebalance_triggered": true,
+  "rebalance_reason": "drift",
+  "safety_checks": {
+    "paper_account": "PASS",
+    "order_notional": "PASS",
+    "concentration": "PASS",
+    "market_open": "FAIL: Market is closed \u2014 submit orders only during trading hours",
+    "last_run": "PASS"
+  },
+  "abort_reason": [
+    "[FAIL] market_open: Market is closed \u2014 submit orders only during trading hours"
+  ]
+}
