@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-12-03T16:04:44.430518+00:00",
+  "dry_run": false,
+  "status": "executed",
+  "price_rows": 420,
+  "price_cols": [
+    "XLK",
+    "XLF",
+    "XLV",
+    "XLE",
+    "XLY",
+    "XLP",
+    "XLI",
+    "XLB",
+    "XLU",
+    "XLRE",
+    "XLC",
+    "TLT",
+    "GLD",
+    "IEF"
+  ],
+  "regime_risk_on": true,
+  "active_assets": [
+    "XLK",
+    "XLE",
+    "XLB"
+  ],
+  "target_weights": {
+    "XLK": 0.212,
+    "XLE": 0.3412,
+    "XLB": 0.4468
+  },
+  "account_equity": 106706.24,
+  "current_weights": {
+    "XLE": 0.3134,
+    "XLK": 0.2774,
+    "XLV": 0.409
+  },
+  "orders": [
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": 41.714203,
+      "notional": 6982.12,
+      "delta_weight": -0.0654,
+      "price": 167.38
+    },
+    {
+      "symbol": "XLV",
+      "side": "sell",
+      "qty": 240.707434,
+      "notional": 43642.66,
+      "delta_weight": -0.409,
+      "price": 181.29
+    },
+    {
+      "symbol": "XLE",
+      "side": "buy",
+      "qty": 46.951108,
+      "notional": 2963.79,
+      "delta_weight": 0.0278,
+      "price": 63.125
+    },
+    {
+      "symbol": "XLB",
+      "side": "buy",
+      "qty": 915.796159,
+      "notional": 47676.35,
+      "delta_weight": 0.4468,
+      "price": 52.06
+    }
+  ],
+  "rebalance_triggered": true,
+  "rebalance_reason": "drift",
+  "safety_checks": {
+    "paper_account": "PASS",
+    "order_notional": "PASS",
+    "concentration": "PASS",
+    "market_open": "PASS",
+    "last_run": "PASS"
+  },
+  "submitted_orders": [
+    {
+      "symbol": "XLK",
+      "order_id": "e023139e-95a2-46a2-a4e2-d32ada0fda9a",
+      "filled_at": "2026-12-03T16:04:44.998600+00:00"
+    },
+    {
+      "symbol": "XLV",
+      "order_id": "936c6679-4f58-49cf-b5cd-7657a3d0f967",
+      "filled_at": "2026-12-03T16:04:45.014465+00:00"
+    },
+    {
+      "symbol": "XLE",
+      "order_id": "3ada241d-f1e1-4e8a-9064-4aca1dd159b2",
+      "filled_at": "2026-12-03T16:04:45.037505+00:00"
+    },
+    {
+      "symbol": "XLB",
+      "order_id": "d497e050-7235-4e68-92f4-78f7787b22a8",
+      "filled_at": "2026-12-03T16:04:45.052477+00:00"
+    }
+  ]
+}
