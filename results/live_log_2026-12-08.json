@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-08T03:12:15.475743+00:00",
+  "dry_run": false,
+  "status": "aborted",
+  "price_rows": 420,
+  "price_cols": [
+    "XLK",
+    "XLF",
+    "XLV",
+    "XLE",
+    "XLY",
+    "XLP",
+    "XLI",
+    "XLB",
+    "XLU",
+    "XLRE",
+    "XLC",
+    "TLT",
+    "GLD",
+    "IEF"
+  ],
+  "regime_risk_on": false,
+  "active_assets": [],
+  "target_weights": {},
+  "account_equity": 104989.76,
+  "current_weights": {
+    "XLB": 0.4523,
+    "XLE": 0.3436,
+    "XLK": 0.2039
+  },
+  "orders": [
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": 135.136989,
+      "notional": 21412.46,
+      "delta_weight": -0.2039,
+      "price": 157.24
+    },
+    {
+      "symbol": "XLE",
+      "side": "sell",
+      "qty": 577.048704,
+      "notional": 36071.31,
+      "delta_weight": -0.3436,
+      "price": 62.51
+    },
+    {
+      "symbol": "XLB",
+      "side": "sell",
+      "qty": 915.796159,
+      "notional": 47484.03,
+      "delta_weight": -0.4523,
+      "price": 51.71
+    }
+  ],
+  "rebalance_triggered": true,
+  "rebalance_reason": "drift",
+  "safety_checks": {
+    "paper_account": "PASS",
+    "order_notional": "PASS",
+    "concentration": "PASS",
+    "market_open": "FAIL: Market is closed \u2014 submit orders only during trading hours",
+    "last_run": "PASS"
+  },
+  "abort_reason": [
+    "[FAIL] market_open: Market is closed \u2014 submit orders only during trading hours"
+  ]
+}
