@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:48:08.504014+00:00",
+  "timestamp": "2026-12-16T21:56:19.456940+00:00",
   "dry_run": false,
   "status": "aborted",
   "price_rows": 420,
@@ -22,36 +22,36 @@
   "regime_risk_on": false,
   "active_assets": [],
   "target_weights": {},
-  "account_equity": 97613.95,
+  "account_equity": 98115.62,
   "current_weights": {
-    "XLB": 0.4502,
-    "XLE": 0.3363,
-    "XLK": 0.2132
+    "XLB": 0.4473,
+    "XLE": 0.3365,
+    "XLK": 0.216
   },
   "orders": [
     {
       "symbol": "XLK",
       "side": "sell",
       "qty": 135.136989,
-      "notional": 20815.15,
-      "delta_weight": -0.2132,
-      "price": 151.98
+      "notional": 21196.24,
+      "delta_weight": -0.216,
+      "price": 156.49
     },
     {
       "symbol": "XLE",
       "side": "sell",
-      "qty": 576.532875,
-      "notional": 32827.78,
-      "delta_weight": -0.3363,
-      "price": 56.94
+      "qty": 577.141032,
+      "notional": 33012.47,
+      "delta_weight": -0.3365,
+      "price": 57.2
     },
     {
       "symbol": "XLB",
       "side": "sell",
-      "qty": 915.414657,
-      "notional": 43949.06,
-      "delta_weight": -0.4502,
-      "price": 48.01
+      "qty": 915.4141,
+      "notional": 43884.95,
+      "delta_weight": -0.4473,
+      "price": 47.94
     }
   ],
   "rebalance_triggered": true,
@@ -61,10 +61,10 @@
     "order_notional": "PASS",
     "concentration": "PASS",
     "market_open": "FAIL: Market is closed \u2014 submit orders only during trading hours",
-    "last_run": "FAIL: Last run was 19.8h ago (minimum 20h required to prevent double-runs)"
+    "last_run": "FAIL: Last run was 15.1h ago (minimum 20h required to prevent double-runs)"
   },
   "abort_reason": [
     "[FAIL] market_open: Market is closed \u2014 submit orders only during trading hours",
-    "[FAIL] last_run: Last run was 19.8h ago (minimum 20h required to prevent double-runs)"
+    "[FAIL] last_run: Last run was 15.1h ago (minimum 20h required to prevent double-runs)"
   ]
 }
