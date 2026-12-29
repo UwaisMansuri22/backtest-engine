@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-12-29T20:57:56.564804+00:00",
+  "dry_run": false,
+  "status": "executed",
+  "price_rows": 420,
+  "price_cols": [
+    "XLK",
+    "XLF",
+    "XLV",
+    "XLE",
+    "XLY",
+    "XLP",
+    "XLI",
+    "XLB",
+    "XLU",
+    "XLRE",
+    "XLC",
+    "TLT",
+    "GLD",
+    "IEF"
+  ],
+  "regime_risk_on": true,
+  "active_assets": [
+    "XLK",
+    "XLE",
+    "XLB"
+  ],
+  "target_weights": {
+    "XLK": 0.2144,
+    "XLE": 0.346,
+    "XLB": 0.4396
+  },
+  "account_equity": 101958.86,
+  "current_weights": {
+    "XLB": 0.4406,
+    "XLE": 0.3483,
+    "XLK": 0.2114
+  },
+  "orders": [
+    {
+      "symbol": "XLK",
+      "side": "buy",
+      "qty": 1.86917,
+      "notional": 310.62,
+      "delta_weight": 0.003,
+      "price": 166.18
+    },
+    {
+      "symbol": "XLE",
+      "side": "sell",
+      "qty": 3.755419,
+      "notional": 237.17,
+      "delta_weight": -0.0023,
+      "price": 63.155
+    },
+    {
+      "symbol": "XLB",
+      "side": "sell",
+      "qty": 1.999528,
+      "notional": 99.96,
+      "delta_weight": -0.001,
+      "price": 49.99
+    }
+  ],
+  "rebalance_triggered": false,
+  "rebalance_reason": "none",
+  "safety_checks": {
+    "paper_account": "PASS",
+    "order_notional": "PASS",
+    "concentration": "PASS",
+    "market_open": "PASS",
+    "last_run": "PASS"
+  },
+  "submitted_orders": []
+}
